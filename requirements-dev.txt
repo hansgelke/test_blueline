@@ -1,0 +1,3 @@
+# Host-side tools (installed in .venv, NOT on the Pico)
+mpremote
+micropython-rp2-stubs
