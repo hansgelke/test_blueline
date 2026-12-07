@@ -59,6 +59,7 @@ async def blinking_led(interval_ms=BLINK_INTERVAL_MS):
     log("blinking_led: started, interval {} ms".format(interval_ms))
     while True:
         led.toggle()
+        log("blinking_led: LED {}".format("on" if led.value() else "off"))
         await asyncio.sleep_ms(interval_ms)
 
 
